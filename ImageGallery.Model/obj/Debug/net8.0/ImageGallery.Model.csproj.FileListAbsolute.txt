@@ -1,0 +1,11 @@
+C:\code\learn\ImageGallery\ImageGallery.Model\bin\Debug\net8.0\ImageGallery.Model.deps.json
+C:\code\learn\ImageGallery\ImageGallery.Model\bin\Debug\net8.0\ImageGallery.Model.dll
+C:\code\learn\ImageGallery\ImageGallery.Model\bin\Debug\net8.0\ImageGallery.Model.pdb
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\ImageGallery.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\ImageGallery.Model.AssemblyInfoInputs.cache
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\ImageGallery.Model.AssemblyInfo.cs
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\ImageGallery.Model.csproj.CoreCompileInputs.cache
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\ImageGallery.Model.dll
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\refint\ImageGallery.Model.dll
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\ImageGallery.Model.pdb
+C:\code\learn\ImageGallery\ImageGallery.Model\obj\Debug\net8.0\ref\ImageGallery.Model.dll
