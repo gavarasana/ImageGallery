@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\code\\learn\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj": {}
+    "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj": {}
   },
   "projects": {
-    "C:\\code\\learn\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj": {
+    "C:\\code\\learn\\idp\\ImageGallery\\ImageAuthroization\\ImageGallery.Authorizations.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\code\\learn\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj",
-        "projectName": "ImageGallery.API",
-        "projectPath": "C:\\code\\learn\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj",
+        "projectUniqueName": "C:\\code\\learn\\idp\\ImageGallery\\ImageAuthroization\\ImageGallery.Authorizations.csproj",
+        "projectName": "ImageGallery.Authorizations",
+        "projectPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageAuthroization\\ImageGallery.Authorizations.csproj",
         "packagesPath": "C:\\Users\\RGavarasana\\.nuget\\packages\\",
-        "outputPath": "C:\\code\\learn\\ImageGallery\\ImageGallery.API\\obj\\",
+        "outputPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageAuthroization\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
           "C:\\Users\\RGavarasana\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -22,15 +26,85 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authorization": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj",
+        "projectName": "ImageGallery.API",
+        "projectPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\ImageGallery.API.csproj",
+        "packagesPath": "C:\\Users\\RGavarasana\\.nuget\\packages\\",
+        "outputPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\RGavarasana\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\code\\learn\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj": {
-                "projectPath": "C:\\code\\learn\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj"
+              "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj": {
+                "projectPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj"
               }
             }
           }
@@ -44,7 +118,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -53,6 +128,10 @@
             "AutoMapper": {
               "target": "Package",
               "version": "[13.0.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
@@ -90,21 +169,25 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\code\\learn\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj": {
+    "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\code\\learn\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj",
+        "projectUniqueName": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj",
         "projectName": "ImageGallery.Model",
-        "projectPath": "C:\\code\\learn\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj",
+        "projectPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Model\\ImageGallery.Model.csproj",
         "packagesPath": "C:\\Users\\RGavarasana\\.nuget\\packages\\",
-        "outputPath": "C:\\code\\learn\\ImageGallery\\ImageGallery.Model\\obj\\",
+        "outputPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Model\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
           "C:\\Users\\RGavarasana\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -112,13 +195,16 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\code\\learn\\idp\\ImageGallery\\ImageAuthroization\\ImageGallery.Authorizations.csproj": {
+                "projectPath": "C:\\code\\learn\\idp\\ImageGallery\\ImageAuthroization\\ImageGallery.Authorizations.csproj"
+              }
+            }
           }
         },
         "warningProperties": {
@@ -130,7 +216,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -151,7 +238,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

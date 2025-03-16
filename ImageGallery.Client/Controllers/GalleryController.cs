@@ -1,10 +1,15 @@
 ﻿using ImageGallery.Client.ViewModels;
 using ImageGallery.Model;
-using Microsoft.AspNetCore.Mvc; 
+using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using System.Security.Claims;
+using System.Text;
 using System.Text.Json;
 
 namespace ImageGallery.Client.Controllers
 {
+    [Authorize]
     public class GalleryController : Controller
     {
         private readonly IHttpClientFactory _httpClientFactory;
@@ -20,7 +25,10 @@ namespace ImageGallery.Client.Controllers
 
         public async Task<IActionResult> Index()
         {
+            await LogTokenInformation();
+
             var httpClient = _httpClientFactory.CreateClient("APIClient");
+            httpClient.DefaultRequestHeaders.Add("Authorization", $"Bearer {await HttpContext.GetTokenAsync("access_token")}");
 
             var request = new HttpRequestMessage(
                 HttpMethod.Get,
@@ -36,6 +44,23 @@ namespace ImageGallery.Client.Controllers
                 var images = await JsonSerializer.DeserializeAsync<List<Image>>(responseStream);
                 return View(new GalleryIndexViewModel(images ?? new List<Image>()));
             }
+        }
+
+        private async Task LogTokenInformation()
+        {
+            var accessToken = await HttpContext.GetTokenAsync("access_token");
+            var idToken = await HttpContext.GetTokenAsync("id_token");
+
+            _logger.LogInformation($"Access Token: {accessToken}");
+            _logger.LogInformation($"Id Token: {idToken}");
+
+            var userClaims = new StringBuilder();
+
+            foreach (var claim in User.Claims)
+            {
+                userClaims.AppendLine($"\t Claim type: {claim.Type} - Claim value: {claim.Value}");
+            }
+            _logger.LogInformation("User Claims:\n {userClaims}", userClaims.ToString());
         }
 
         public async Task<IActionResult> EditImage(Guid id)
@@ -122,6 +147,7 @@ namespace ImageGallery.Client.Controllers
             return RedirectToAction("Index");
         }
 
+        [Authorize(Roles = "Premium")]
         public IActionResult AddImage()
         {
             return View();
@@ -129,6 +155,7 @@ namespace ImageGallery.Client.Controllers
 
         [HttpPost]
         [ValidateAntiForgeryToken]
+        [Authorize(Policy = "CanAddImage")]
         public async Task<IActionResult> AddImage(AddImageViewModel addImageViewModel)
         {
             if (!ModelState.IsValid)

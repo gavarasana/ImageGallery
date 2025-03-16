@@ -1,0 +1,13 @@
+C:\code\learn\ImageGallery1\ImageAuthroization\bin\Debug\net8.0\ImageAuthroization.deps.json
+C:\code\learn\ImageGallery1\ImageAuthroization\bin\Debug\net8.0\ImageAuthroization.dll
+C:\code\learn\ImageGallery1\ImageAuthroization\bin\Debug\net8.0\ImageAuthroization.pdb
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.csproj.AssemblyReference.cache
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.AssemblyInfoInputs.cache
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.AssemblyInfo.cs
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.csproj.CoreCompileInputs.cache
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.sourcelink.json
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.dll
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\refint\ImageAuthroization.dll
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ImageAuthroization.pdb
+C:\code\learn\ImageGallery1\ImageAuthroization\obj\Debug\net8.0\ref\ImageAuthroization.dll
