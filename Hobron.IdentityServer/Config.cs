@@ -76,8 +76,14 @@ public static class Config
                     ClientSecrets = { new Secret("musicsecret".Sha256()) },
                     RequirePkce = true,
                     RequireConsent = false,
-                    RedirectUris = { "https://localhost:7185/authentication/login-callback" },
-                    PostLogoutRedirectUris = { "https://localhost:7185/authentication/logout-callback" },
+                 RedirectUris = new List<string>
+                {
+                    "https://localhost:7185/signin-oidc"
+                },
+                PostLogoutRedirectUris = new List<string>
+                {
+                    "https://localhost:7185/signout-callback-oidc"
+                },
                     AllowedScopes =
                     {
                         IdentityServerConstants.StandardScopes.OpenId,

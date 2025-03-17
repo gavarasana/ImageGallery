@@ -22,12 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -38,8 +34,7 @@
               "RelativeToolTip": "Pages\\TestUsers.cs",
               "ViewState": "AgIAAC4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-16T00:11:10.078Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-16T00:11:10.078Z"
             },
             {
               "$type": "Document",
@@ -51,8 +46,7 @@
               "RelativeToolTip": "Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-03-16T00:10:30.728Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-16T00:10:30.728Z"
             },
             {
               "$type": "Document",
@@ -62,7 +56,7 @@
               "RelativeDocumentMoniker": "Config.cs",
               "ToolTip": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Config.cs",
               "RelativeToolTip": "Config.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAqwE4AAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-16T00:08:08.749Z",
               "EditorCaption": ""
