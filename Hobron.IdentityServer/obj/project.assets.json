@@ -1545,7 +1545,7 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\gavar\\.nuget\\packages\\": {},
+    "C:\\Users\\RGavarasana\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
@@ -1554,14 +1554,14 @@
       "projectUniqueName": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Hobron.IdentityServer.csproj",
       "projectName": "Hobron.IdentityServer",
       "projectPath": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Hobron.IdentityServer.csproj",
-      "packagesPath": "C:\\Users\\gavar\\.nuget\\packages\\",
+      "packagesPath": "C:\\Users\\RGavarasana\\.nuget\\packages\\",
       "outputPath": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\gavar\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\RGavarasana\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

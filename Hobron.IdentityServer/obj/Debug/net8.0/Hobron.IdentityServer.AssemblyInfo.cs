@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hobron.IdentityServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec1e6b7e67e95266c62124f905186d153013b3d3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+868f931a1ba1de6f828d426d24720c7352f22f92")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hobron.IdentityServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hobron.IdentityServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

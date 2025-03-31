@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ctRrVRgObceUw656BbXn7uPLu3rGnZcT96nW5wJ8DZ8=",
+  "Hash": "LFZOQ2llajpE2cYH6vAiv0ifXGu3Jb/kaqjgRCN9NAk=",
   "Source": "Hobron.IdentityServer",
   "BasePath": "_content/Hobron.IdentityServer",
   "Mode": "Default",
@@ -31,8 +31,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "c2rj6j4lma",
-      "Integrity": "xIF35ImPb+0Cvyc3I3Fv+XQZS+fN2m/E5zJaX2h5H4M=",
+      "Fingerprint": "ylw7lh1xni",
+      "Integrity": "KvbWd62P0aPU9L21MF5QspDpoSpbmSDYv3NsbLrhefE=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.css"
@@ -73,8 +73,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "vj83merm3x",
-      "Integrity": "C0wyj8MbXzNbnmkVQGPqPf3CKTzAHwpmLu4IkdNPfLU=",
+      "Fingerprint": "dkl3phh1yg",
+      "Integrity": "E4PH3WyaPBr8II+p/w42pAUQfqDOzLmGCcZ5Y1IfVxc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.scss"
@@ -136,8 +136,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "vq1rvplx67",
-      "Integrity": "aauz9fU4xEP+2h0zK+gAD/3MHGwolFlS/1aogjrzlgM=",
+      "Fingerprint": "x0syeyqenc",
+      "Integrity": "YXj/BBuD7jk6FlZPlk2n2laoSm9BdMlsYqzEC3vJ2CI=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\signin-redirect.js"
@@ -157,8 +157,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "sadn9an9qc",
-      "Integrity": "FGRG/Q3dPAszCN6IOhPHPoPAOuNCvPzLUzss3/p1s9I=",
+      "Fingerprint": "j3c2yxqwht",
+      "Integrity": "v8/8S8AG914n3GnLPuwDE6ptwic7+LMr5b01Bs97v38=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\signout-redirect.js"
@@ -178,8 +178,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "17nzjfw9b0",
-      "Integrity": "09Dy7zBCnVPSlh/yo32msCayFQCrB/+d3evXarJidfQ=",
+      "Fingerprint": "dtb4w11tg4",
+      "Integrity": "L9fxXhh0DKyukbrb0cy4GeQxzbUQ2K8+70UQCD3i5zM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
@@ -220,8 +220,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "av9bpvv7y2",
-      "Integrity": "tksjtKYqF9MUtk8tx2JgtMW80QE1wJLrWTctmYwu964=",
+      "Fingerprint": "516mnhqjuj",
+      "Integrity": "93wNFzm2GO3EoByj9rKZCwGjAJAwr0nujPaOgwUt8ZQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
@@ -262,8 +262,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "r69crzthl4",
-      "Integrity": "fc/CLJxKYrG9ON0Zs2KmPo4DY1+S9YTm3oc7QK6DQDw=",
+      "Fingerprint": "v2ivwpkqad",
+      "Integrity": "R1GSXe1KGXUbB5LRkcwDbBnoC2j/UgVGBcR2mxOjjG8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
@@ -304,8 +304,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "cfq2qlhvg8",
-      "Integrity": "SJDVjT8UH3sezko/kcO9r67vk5CX8fylIUoHEtVFpM8=",
+      "Fingerprint": "pbe9k3zi67",
+      "Integrity": "Ox8H+DLyNLmbsy0unOdOpDT5rBGgsSNHmoiiAYvoK1I=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
@@ -346,8 +346,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "05ybhn6krb",
-      "Integrity": "bLGQexcEEhi+sYjgHtQFVHbcwFVFHWK+o23OV4mGVWY=",
+      "Fingerprint": "yvnwahudtr",
+      "Integrity": "7o4if/8U8F8pzT376nBLy1R93HsXAbm+Fcv+bSsuvJ0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
@@ -388,8 +388,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "9v8mm62ncy",
-      "Integrity": "m5sy3j1xOfTMZ7K8k0nHizYlF3N0q8yxV5WR64lP5fw=",
+      "Fingerprint": "2hk6trcn89",
+      "Integrity": "2kkMxiKVm/28PqTYiAIS9eN3EjIV3wRubwkpd6cQxH0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
@@ -430,8 +430,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "vsgvgf8rh5",
-      "Integrity": "Ma1BS5KNMwm8AXr2UffQBKpOpDb5QMISaNmXn6b63/s=",
+      "Fingerprint": "r27yxon8ig",
+      "Integrity": "U+mDCLgTk8IMb18+fQT+ucvP73uHTPaG2qZU9o7smtE=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
@@ -472,8 +472,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "uv0xslgry7",
-      "Integrity": "Rq1LBEXTTi2wuiG6upa688yjRpAG/wkDCxG3TClaKN4=",
+      "Fingerprint": "v56xyg1lj8",
+      "Integrity": "jXCJJT3KKcnNjZ3rfsabCj1EX4j2omR4xxm+H5CtywE=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
@@ -514,8 +514,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "4ldag2t409",
-      "Integrity": "SIsIXc8gLWU56TztRQG+JsJk7kpGjeL+HAjbdQLC1+k=",
+      "Fingerprint": "poap4f3u6o",
+      "Integrity": "WdL2tWzdI6gzpVFnFzaxEwIj8WsZD5L1TlHTKQ2DO1g=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
@@ -556,8 +556,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "qug0uehi2j",
-      "Integrity": "Urt0RoYuR58BNJS6LO+xEFxo5m9b4k+1cXPIG7OV+OE=",
+      "Fingerprint": "owsa6kxplw",
+      "Integrity": "2JaAhvdQnfNMMnhWPauHOZ2k+dzftBmBjjownu3HC4g=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
@@ -598,8 +598,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "akijpr4vix",
-      "Integrity": "uunJtY5PqFdBggL7t4JIXPsTUExdWf4eu0i882swmJ4=",
+      "Fingerprint": "5oo2ye9g4c",
+      "Integrity": "myzi2Xk/FPD7GnfOZJYazBFX+yWFgVbEcTlJEQeXCss=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
@@ -619,8 +619,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "uiiljo4i0a",
-      "Integrity": "+psFtBmzNsyP6FAAMQ2TWsdbhLIPIHf/wk7bfSiBVfM=",
+      "Fingerprint": "i6jovj3f6q",
+      "Integrity": "GhL36lZjielILbM5bTs07juwP0ubUFT2EaNYcc6wx50=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\README.md"
@@ -640,8 +640,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "7o14k7fc91",
-      "Integrity": "iR5IVM7pxN2xAnTMFuzb8s6bKp3cUQvM0CVaxL5A5R4=",
+      "Fingerprint": "ismbivwgyj",
+      "Integrity": "3onMpdzXB/iApYOTIf786yeESEKT6rDCr0iiXqWMqH4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap4-glyphicons\\css\\bootstrap-glyphicons.css"
@@ -661,8 +661,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "k629ngt72g",
-      "Integrity": "tEW3G33rYs3RI77RLeeXk9863omEEHwNvaBslaUL4pM=",
+      "Fingerprint": "569jtchv1l",
+      "Integrity": "043sqaIiXIO8ehgr73Uk2TIu7wbd4AywV8n9nXQAak8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap4-glyphicons\\css\\bootstrap-glyphicons.min.css"
@@ -703,8 +703,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "r3m9qmfdw3",
-      "Integrity": "2YXNoDTqtMnyQDl2+NFx+/bvxLWTEH2LFAHlttqkYpU=",
+      "Fingerprint": "masyeah4yd",
+      "Integrity": "QvYGWdJlwaPDD5+kKry7Vr1KU69Ng9MW1t16NpA8Q+U=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap4-glyphicons\\fonts\\glyphicons\\glyphicons-halflings-regular.svg"
@@ -787,8 +787,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "iwxl1iw2pk",
-      "Integrity": "HrhfyXIkWY2tGFK11kg7vPCqhgh5DcxleloqdhrpyMY=",
+      "Fingerprint": "vi20d9u1w1",
+      "Integrity": "xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap4-glyphicons\\LICENSE"
@@ -808,8 +808,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "cyfkun2o9o",
-      "Integrity": "xEfBRluyN1cZRjElJiobjwewnD8G5pmIUs5bVs7cV8I=",
+      "Fingerprint": "l5aubhu0bo",
+      "Integrity": "F8JM1/8+I7u7Ss6PfOPp0vLgVjUqt0SbpE+y0qRdA00=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap4-glyphicons\\maps\\glyphicons-fontawesome.css"
@@ -829,8 +829,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "pw8q1p6cj5",
-      "Integrity": "mbRCuSk2/Jsc3sYSND3A9lF29Zd6lZmUkGUf+k3CDYE=",
+      "Fingerprint": "a6hx60li6p",
+      "Integrity": "zpT3oXI4QryzQUNjrUqtTw6SBfqgjYfceqzuDMeHbr4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap4-glyphicons\\maps\\glyphicons-fontawesome.less"
@@ -871,8 +871,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "ukz1g2vv03",
-      "Integrity": "oo12yYOwbYfrLG1t6v9+HU+vMvEnlKkr1eIcdUwG7Zs=",
+      "Fingerprint": "vwa26bmbsk",
+      "Integrity": "QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
@@ -892,8 +892,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "rm8d4uw1xt",
-      "Integrity": "82hEkGrSMJh3quMSG4f7FbngmAPLTDM63H4eNayS4Us=",
+      "Fingerprint": "5trh6b1mit",
+      "Integrity": "9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
@@ -934,8 +934,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "d69wl3ri9r",
-      "Integrity": "dUctYlJC5mEdVpwfQdsaC/DusCTF3JRxSkRvqBf9YEM=",
+      "Fingerprint": "yks9jwqdnr",
+      "Integrity": "DrT5NfxfbHvMHux31Lkhxg42LY6of8TaYyK50jnxRnM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.slim.js"
@@ -955,8 +955,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "w2zaj1k8fa",
-      "Integrity": "GKc/Ggw4TYpRFISB2sJfIOjWaFWhLlk1nbwJijGoY7o=",
+      "Fingerprint": "t0knxd0p3j",
+      "Integrity": "4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js"
@@ -997,8 +997,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "oqajbudhie",
-      "Integrity": "IPDmmnDKeuZ2ag+lFwpz/Pb3kcWZkWttqV1ur2AxPps=",
+      "Fingerprint": "33bcjk7gyg",
+      "Integrity": "H/YDEY79sxN5lWfLSkCFlJVDhPQIQ8pvKcWW9bH4kH0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
@@ -1018,59 +1018,14 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "uz1jiftsed",
-      "Integrity": "JrH/0shezfLLp5cmgmjSisdvGCoLTh3P9VCuQY9CiNQ=",
+      "Fingerprint": "gvt36kw2jb",
+      "Integrity": "BDCRyYegEcPxQYM28W8IwtCFbNSdDctV+849FZVNF4o=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\README.md"
     }
   ],
   "Endpoints": [
-    {
-      "Route": "css/site.c2rj6j4lma.css",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\css\\site.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "587"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"xIF35ImPb+0Cvyc3I3Fv+XQZS+fN2m/E5zJaX2h5H4M=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "c2rj6j4lma"
-        },
-        {
-          "Name": "label",
-          "Value": "css/site.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-xIF35ImPb+0Cvyc3I3Fv+XQZS+fN2m/E5zJaX2h5H4M="
-        }
-      ]
-    },
     {
       "Route": "css/site.css",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\css\\site.css",
@@ -1082,7 +1037,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "587"
+          "Value": "548"
         },
         {
           "Name": "Content-Type",
@@ -1090,11 +1045,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"xIF35ImPb+0Cvyc3I3Fv+XQZS+fN2m/E5zJaX2h5H4M=\""
+          "Value": "\"KvbWd62P0aPU9L21MF5QspDpoSpbmSDYv3NsbLrhefE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1104,7 +1059,52 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-xIF35ImPb+0Cvyc3I3Fv+XQZS+fN2m/E5zJaX2h5H4M="
+          "Value": "sha256-KvbWd62P0aPU9L21MF5QspDpoSpbmSDYv3NsbLrhefE="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.dkl3phh1yg.scss",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\css\\site.scss",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "579"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E4PH3WyaPBr8II+p/w42pAUQfqDOzLmGCcZ5Y1IfVxc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dkl3phh1yg"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.scss"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-E4PH3WyaPBr8II+p/w42pAUQfqDOzLmGCcZ5Y1IfVxc="
         }
       ]
     },
@@ -1131,7 +1131,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1168,7 +1168,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1201,7 +1201,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "629"
+          "Value": "579"
         },
         {
           "Name": "Content-Type",
@@ -1209,11 +1209,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"C0wyj8MbXzNbnmkVQGPqPf3CKTzAHwpmLu4IkdNPfLU=\""
+          "Value": "\"E4PH3WyaPBr8II+p/w42pAUQfqDOzLmGCcZ5Y1IfVxc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1223,13 +1223,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-C0wyj8MbXzNbnmkVQGPqPf3CKTzAHwpmLu4IkdNPfLU="
+          "Value": "sha256-E4PH3WyaPBr8II+p/w42pAUQfqDOzLmGCcZ5Y1IfVxc="
         }
       ]
     },
     {
-      "Route": "css/site.vj83merm3x.scss",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\css\\site.scss",
+      "Route": "css/site.ylw7lh1xni.css",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\css\\site.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1238,19 +1238,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "629"
+          "Value": "548"
         },
         {
           "Name": "Content-Type",
-          "Value": "application/octet-stream"
+          "Value": "text/css"
         },
         {
           "Name": "ETag",
-          "Value": "\"C0wyj8MbXzNbnmkVQGPqPf3CKTzAHwpmLu4IkdNPfLU=\""
+          "Value": "\"KvbWd62P0aPU9L21MF5QspDpoSpbmSDYv3NsbLrhefE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1260,15 +1260,15 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "vj83merm3x"
+          "Value": "ylw7lh1xni"
         },
         {
           "Name": "label",
-          "Value": "css/site.scss"
+          "Value": "css/site.css"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-C0wyj8MbXzNbnmkVQGPqPf3CKTzAHwpmLu4IkdNPfLU="
+          "Value": "sha256-KvbWd62P0aPU9L21MF5QspDpoSpbmSDYv3NsbLrhefE="
         }
       ]
     },
@@ -1295,7 +1295,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1340,7 +1340,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1377,7 +1377,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1422,7 +1422,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1447,7 +1447,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "101"
+          "Value": "100"
         },
         {
           "Name": "Content-Type",
@@ -1455,11 +1455,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"aauz9fU4xEP+2h0zK+gAD/3MHGwolFlS/1aogjrzlgM=\""
+          "Value": "\"YXj/BBuD7jk6FlZPlk2n2laoSm9BdMlsYqzEC3vJ2CI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1469,12 +1469,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-aauz9fU4xEP+2h0zK+gAD/3MHGwolFlS/1aogjrzlgM="
+          "Value": "sha256-YXj/BBuD7jk6FlZPlk2n2laoSm9BdMlsYqzEC3vJ2CI="
         }
       ]
     },
     {
-      "Route": "js/signin-redirect.vq1rvplx67.js",
+      "Route": "js/signin-redirect.x0syeyqenc.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\js\\signin-redirect.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -1484,7 +1484,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "101"
+          "Value": "100"
         },
         {
           "Name": "Content-Type",
@@ -1492,11 +1492,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"aauz9fU4xEP+2h0zK+gAD/3MHGwolFlS/1aogjrzlgM=\""
+          "Value": "\"YXj/BBuD7jk6FlZPlk2n2laoSm9BdMlsYqzEC3vJ2CI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1506,7 +1506,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "vq1rvplx67"
+          "Value": "x0syeyqenc"
         },
         {
           "Name": "label",
@@ -1514,7 +1514,52 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-aauz9fU4xEP+2h0zK+gAD/3MHGwolFlS/1aogjrzlgM="
+          "Value": "sha256-YXj/BBuD7jk6FlZPlk2n2laoSm9BdMlsYqzEC3vJ2CI="
+        }
+      ]
+    },
+    {
+      "Route": "js/signout-redirect.j3c2yxqwht.js",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\js\\signout-redirect.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "169"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"v8/8S8AG914n3GnLPuwDE6ptwic7+LMr5b01Bs97v38=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j3c2yxqwht"
+        },
+        {
+          "Name": "label",
+          "Value": "js/signout-redirect.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-v8/8S8AG914n3GnLPuwDE6ptwic7+LMr5b01Bs97v38="
         }
       ]
     },
@@ -1529,7 +1574,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "175"
+          "Value": "169"
         },
         {
           "Name": "Content-Type",
@@ -1537,11 +1582,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"FGRG/Q3dPAszCN6IOhPHPoPAOuNCvPzLUzss3/p1s9I=\""
+          "Value": "\"v8/8S8AG914n3GnLPuwDE6ptwic7+LMr5b01Bs97v38=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1551,97 +1596,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-FGRG/Q3dPAszCN6IOhPHPoPAOuNCvPzLUzss3/p1s9I="
-        }
-      ]
-    },
-    {
-      "Route": "js/signout-redirect.sadn9an9qc.js",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\js\\signout-redirect.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "175"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"FGRG/Q3dPAszCN6IOhPHPoPAOuNCvPzLUzss3/p1s9I=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "sadn9an9qc"
-        },
-        {
-          "Name": "label",
-          "Value": "js/signout-redirect.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-FGRG/Q3dPAszCN6IOhPHPoPAOuNCvPzLUzss3/p1s9I="
-        }
-      ]
-    },
-    {
-      "Route": "lib/bootstrap/dist/css/bootstrap.17nzjfw9b0.css",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "208502"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"09Dy7zBCnVPSlh/yo32msCayFQCrB/+d3evXarJidfQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "17nzjfw9b0"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap/dist/css/bootstrap.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-09Dy7zBCnVPSlh/yo32msCayFQCrB/+d3evXarJidfQ="
+          "Value": "sha256-v8/8S8AG914n3GnLPuwDE6ptwic7+LMr5b01Bs97v38="
         }
       ]
     },
@@ -1656,7 +1611,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "208502"
+          "Value": "198240"
         },
         {
           "Name": "Content-Type",
@@ -1664,11 +1619,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"09Dy7zBCnVPSlh/yo32msCayFQCrB/+d3evXarJidfQ=\""
+          "Value": "\"L9fxXhh0DKyukbrb0cy4GeQxzbUQ2K8+70UQCD3i5zM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1678,7 +1633,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-09Dy7zBCnVPSlh/yo32msCayFQCrB/+d3evXarJidfQ="
+          "Value": "sha256-L9fxXhh0DKyukbrb0cy4GeQxzbUQ2K8+70UQCD3i5zM="
         }
       ]
     },
@@ -1705,7 +1660,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1750,7 +1705,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1765,8 +1720,8 @@
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/css/bootstrap.min.av9bpvv7y2.css",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Route": "lib/bootstrap/dist/css/bootstrap.dtb4w11tg4.css",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1775,7 +1730,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "160398"
+          "Value": "198240"
         },
         {
           "Name": "Content-Type",
@@ -1783,11 +1738,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"tksjtKYqF9MUtk8tx2JgtMW80QE1wJLrWTctmYwu964=\""
+          "Value": "\"L9fxXhh0DKyukbrb0cy4GeQxzbUQ2K8+70UQCD3i5zM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1797,7 +1752,52 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "av9bpvv7y2"
+          "Value": "dtb4w11tg4"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/css/bootstrap.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-L9fxXhh0DKyukbrb0cy4GeQxzbUQ2K8+70UQCD3i5zM="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap.min.516mnhqjuj.css",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "160392"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"93wNFzm2GO3EoByj9rKZCwGjAJAwr0nujPaOgwUt8ZQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "516mnhqjuj"
         },
         {
           "Name": "label",
@@ -1805,7 +1805,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-tksjtKYqF9MUtk8tx2JgtMW80QE1wJLrWTctmYwu964="
+          "Value": "sha256-93wNFzm2GO3EoByj9rKZCwGjAJAwr0nujPaOgwUt8ZQ="
         }
       ]
     },
@@ -1820,7 +1820,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "160398"
+          "Value": "160392"
         },
         {
           "Name": "Content-Type",
@@ -1828,11 +1828,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"tksjtKYqF9MUtk8tx2JgtMW80QE1wJLrWTctmYwu964=\""
+          "Value": "\"93wNFzm2GO3EoByj9rKZCwGjAJAwr0nujPaOgwUt8ZQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1842,7 +1842,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-tksjtKYqF9MUtk8tx2JgtMW80QE1wJLrWTctmYwu964="
+          "Value": "sha256-93wNFzm2GO3EoByj9rKZCwGjAJAwr0nujPaOgwUt8ZQ="
         }
       ]
     },
@@ -1869,7 +1869,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1914,7 +1914,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1939,7 +1939,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "71343"
+          "Value": "67472"
         },
         {
           "Name": "Content-Type",
@@ -1947,11 +1947,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"fc/CLJxKYrG9ON0Zs2KmPo4DY1+S9YTm3oc7QK6DQDw=\""
+          "Value": "\"R1GSXe1KGXUbB5LRkcwDbBnoC2j/UgVGBcR2mxOjjG8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1961,7 +1961,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-fc/CLJxKYrG9ON0Zs2KmPo4DY1+S9YTm3oc7QK6DQDw="
+          "Value": "sha256-R1GSXe1KGXUbB5LRkcwDbBnoC2j/UgVGBcR2mxOjjG8="
         }
       ]
     },
@@ -1988,7 +1988,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2033,7 +2033,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2048,51 +2048,6 @@
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/css/bootstrap-grid.min.cfq2qlhvg8.css",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "50642"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"SJDVjT8UH3sezko/kcO9r67vk5CX8fylIUoHEtVFpM8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "cfq2qlhvg8"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap/dist/css/bootstrap-grid.min.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-SJDVjT8UH3sezko/kcO9r67vk5CX8fylIUoHEtVFpM8="
-        }
-      ]
-    },
-    {
       "Route": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "Selectors": [],
@@ -2103,7 +2058,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "50642"
+          "Value": "50636"
         },
         {
           "Name": "Content-Type",
@@ -2111,11 +2066,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"SJDVjT8UH3sezko/kcO9r67vk5CX8fylIUoHEtVFpM8=\""
+          "Value": "\"Ox8H+DLyNLmbsy0unOdOpDT5rBGgsSNHmoiiAYvoK1I=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2125,7 +2080,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-SJDVjT8UH3sezko/kcO9r67vk5CX8fylIUoHEtVFpM8="
+          "Value": "sha256-Ox8H+DLyNLmbsy0unOdOpDT5rBGgsSNHmoiiAYvoK1I="
         }
       ]
     },
@@ -2152,7 +2107,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2197,7 +2152,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2212,7 +2167,52 @@
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/css/bootstrap-grid.r69crzthl4.css",
+      "Route": "lib/bootstrap/dist/css/bootstrap-grid.min.pbe9k3zi67.css",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50636"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ox8H+DLyNLmbsy0unOdOpDT5rBGgsSNHmoiiAYvoK1I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pbe9k3zi67"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/css/bootstrap-grid.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ox8H+DLyNLmbsy0unOdOpDT5rBGgsSNHmoiiAYvoK1I="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/css/bootstrap-grid.v2ivwpkqad.css",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2222,7 +2222,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "71343"
+          "Value": "67472"
         },
         {
           "Name": "Content-Type",
@@ -2230,11 +2230,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"fc/CLJxKYrG9ON0Zs2KmPo4DY1+S9YTm3oc7QK6DQDw=\""
+          "Value": "\"R1GSXe1KGXUbB5LRkcwDbBnoC2j/UgVGBcR2mxOjjG8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2244,7 +2244,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "r69crzthl4"
+          "Value": "v2ivwpkqad"
         },
         {
           "Name": "label",
@@ -2252,52 +2252,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-fc/CLJxKYrG9ON0Zs2KmPo4DY1+S9YTm3oc7QK6DQDw="
-        }
-      ]
-    },
-    {
-      "Route": "lib/bootstrap/dist/css/bootstrap-reboot.05ybhn6krb.css",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5125"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"bLGQexcEEhi+sYjgHtQFVHbcwFVFHWK+o23OV4mGVWY=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "05ybhn6krb"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap/dist/css/bootstrap-reboot.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-bLGQexcEEhi+sYjgHtQFVHbcwFVFHWK+o23OV4mGVWY="
+          "Value": "sha256-R1GSXe1KGXUbB5LRkcwDbBnoC2j/UgVGBcR2mxOjjG8="
         }
       ]
     },
@@ -2312,7 +2267,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "5125"
+          "Value": "4800"
         },
         {
           "Name": "Content-Type",
@@ -2320,11 +2275,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"bLGQexcEEhi+sYjgHtQFVHbcwFVFHWK+o23OV4mGVWY=\""
+          "Value": "\"7o4if/8U8F8pzT376nBLy1R93HsXAbm+Fcv+bSsuvJ0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2334,7 +2289,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-bLGQexcEEhi+sYjgHtQFVHbcwFVFHWK+o23OV4mGVWY="
+          "Value": "sha256-7o4if/8U8F8pzT376nBLy1R93HsXAbm+Fcv+bSsuvJ0="
         }
       ]
     },
@@ -2361,7 +2316,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2406,7 +2361,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2421,7 +2376,7 @@
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/css/bootstrap-reboot.min.9v8mm62ncy.css",
+      "Route": "lib/bootstrap/dist/css/bootstrap-reboot.min.2hk6trcn89.css",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2431,7 +2386,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "3942"
+          "Value": "3935"
         },
         {
           "Name": "Content-Type",
@@ -2439,11 +2394,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"m5sy3j1xOfTMZ7K8k0nHizYlF3N0q8yxV5WR64lP5fw=\""
+          "Value": "\"2kkMxiKVm/28PqTYiAIS9eN3EjIV3wRubwkpd6cQxH0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2453,7 +2408,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "9v8mm62ncy"
+          "Value": "2hk6trcn89"
         },
         {
           "Name": "label",
@@ -2461,7 +2416,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-m5sy3j1xOfTMZ7K8k0nHizYlF3N0q8yxV5WR64lP5fw="
+          "Value": "sha256-2kkMxiKVm/28PqTYiAIS9eN3EjIV3wRubwkpd6cQxH0="
         }
       ]
     },
@@ -2476,7 +2431,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "3942"
+          "Value": "3935"
         },
         {
           "Name": "Content-Type",
@@ -2484,11 +2439,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"m5sy3j1xOfTMZ7K8k0nHizYlF3N0q8yxV5WR64lP5fw=\""
+          "Value": "\"2kkMxiKVm/28PqTYiAIS9eN3EjIV3wRubwkpd6cQxH0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2498,7 +2453,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-m5sy3j1xOfTMZ7K8k0nHizYlF3N0q8yxV5WR64lP5fw="
+          "Value": "sha256-2kkMxiKVm/28PqTYiAIS9eN3EjIV3wRubwkpd6cQxH0="
         }
       ]
     },
@@ -2525,7 +2480,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2570,7 +2525,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2585,8 +2540,8 @@
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/js/bootstrap.4ldag2t409.js",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Route": "lib/bootstrap/dist/css/bootstrap-reboot.yvnwahudtr.css",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -2595,19 +2550,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "148104"
+          "Value": "4800"
         },
         {
           "Name": "Content-Type",
-          "Value": "text/javascript"
+          "Value": "text/css"
         },
         {
           "Name": "ETag",
-          "Value": "\"SIsIXc8gLWU56TztRQG+JsJk7kpGjeL+HAjbdQLC1+k=\""
+          "Value": "\"7o4if/8U8F8pzT376nBLy1R93HsXAbm+Fcv+bSsuvJ0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2617,15 +2572,15 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "4ldag2t409"
+          "Value": "yvnwahudtr"
         },
         {
           "Name": "label",
-          "Value": "lib/bootstrap/dist/js/bootstrap.js"
+          "Value": "lib/bootstrap/dist/css/bootstrap-reboot.css"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-SIsIXc8gLWU56TztRQG+JsJk7kpGjeL+HAjbdQLC1+k="
+          "Value": "sha256-7o4if/8U8F8pzT376nBLy1R93HsXAbm+Fcv+bSsuvJ0="
         }
       ]
     },
@@ -2640,7 +2595,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "243548"
+          "Value": "236517"
         },
         {
           "Name": "Content-Type",
@@ -2648,11 +2603,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Ma1BS5KNMwm8AXr2UffQBKpOpDb5QMISaNmXn6b63/s=\""
+          "Value": "\"U+mDCLgTk8IMb18+fQT+ucvP73uHTPaG2qZU9o7smtE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2662,7 +2617,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-Ma1BS5KNMwm8AXr2UffQBKpOpDb5QMISaNmXn6b63/s="
+          "Value": "sha256-U+mDCLgTk8IMb18+fQT+ucvP73uHTPaG2qZU9o7smtE="
         }
       ]
     },
@@ -2689,7 +2644,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2726,7 +2681,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2759,7 +2714,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "84158"
+          "Value": "84152"
         },
         {
           "Name": "Content-Type",
@@ -2767,11 +2722,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Rq1LBEXTTi2wuiG6upa688yjRpAG/wkDCxG3TClaKN4=\""
+          "Value": "\"jXCJJT3KKcnNjZ3rfsabCj1EX4j2omR4xxm+H5CtywE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2781,7 +2736,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-Rq1LBEXTTi2wuiG6upa688yjRpAG/wkDCxG3TClaKN4="
+          "Value": "sha256-jXCJJT3KKcnNjZ3rfsabCj1EX4j2omR4xxm+H5CtywE="
         }
       ]
     },
@@ -2808,7 +2763,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2853,7 +2808,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2868,7 +2823,7 @@
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.uv0xslgry7.js",
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.min.v56xyg1lj8.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2878,7 +2833,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "84158"
+          "Value": "84152"
         },
         {
           "Name": "Content-Type",
@@ -2886,11 +2841,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Rq1LBEXTTi2wuiG6upa688yjRpAG/wkDCxG3TClaKN4=\""
+          "Value": "\"jXCJJT3KKcnNjZ3rfsabCj1EX4j2omR4xxm+H5CtywE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2900,7 +2855,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "uv0xslgry7"
+          "Value": "v56xyg1lj8"
         },
         {
           "Name": "label",
@@ -2908,12 +2863,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-Rq1LBEXTTi2wuiG6upa688yjRpAG/wkDCxG3TClaKN4="
+          "Value": "sha256-jXCJJT3KKcnNjZ3rfsabCj1EX4j2omR4xxm+H5CtywE="
         }
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.vsgvgf8rh5.js",
+      "Route": "lib/bootstrap/dist/js/bootstrap.bundle.r27yxon8ig.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2923,7 +2878,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "243548"
+          "Value": "236517"
         },
         {
           "Name": "Content-Type",
@@ -2931,11 +2886,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Ma1BS5KNMwm8AXr2UffQBKpOpDb5QMISaNmXn6b63/s=\""
+          "Value": "\"U+mDCLgTk8IMb18+fQT+ucvP73uHTPaG2qZU9o7smtE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2945,7 +2900,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "vsgvgf8rh5"
+          "Value": "r27yxon8ig"
         },
         {
           "Name": "label",
@@ -2953,7 +2908,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-Ma1BS5KNMwm8AXr2UffQBKpOpDb5QMISaNmXn6b63/s="
+          "Value": "sha256-U+mDCLgTk8IMb18+fQT+ucvP73uHTPaG2qZU9o7smtE="
         }
       ]
     },
@@ -2968,7 +2923,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "148104"
+          "Value": "143686"
         },
         {
           "Name": "Content-Type",
@@ -2976,11 +2931,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"SIsIXc8gLWU56TztRQG+JsJk7kpGjeL+HAjbdQLC1+k=\""
+          "Value": "\"WdL2tWzdI6gzpVFnFzaxEwIj8WsZD5L1TlHTKQ2DO1g=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2990,7 +2945,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-SIsIXc8gLWU56TztRQG+JsJk7kpGjeL+HAjbdQLC1+k="
+          "Value": "sha256-WdL2tWzdI6gzpVFnFzaxEwIj8WsZD5L1TlHTKQ2DO1g="
         }
       ]
     },
@@ -3017,7 +2972,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3062,7 +3017,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3087,7 +3042,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "63246"
+          "Value": "63240"
         },
         {
           "Name": "Content-Type",
@@ -3095,11 +3050,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Urt0RoYuR58BNJS6LO+xEFxo5m9b4k+1cXPIG7OV+OE=\""
+          "Value": "\"2JaAhvdQnfNMMnhWPauHOZ2k+dzftBmBjjownu3HC4g=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3109,7 +3064,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-Urt0RoYuR58BNJS6LO+xEFxo5m9b4k+1cXPIG7OV+OE="
+          "Value": "sha256-2JaAhvdQnfNMMnhWPauHOZ2k+dzftBmBjjownu3HC4g="
         }
       ]
     },
@@ -3136,7 +3091,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3173,7 +3128,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3196,7 +3151,7 @@
       ]
     },
     {
-      "Route": "lib/bootstrap/dist/js/bootstrap.min.qug0uehi2j.js",
+      "Route": "lib/bootstrap/dist/js/bootstrap.min.owsa6kxplw.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -3206,7 +3161,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "63246"
+          "Value": "63240"
         },
         {
           "Name": "Content-Type",
@@ -3214,11 +3169,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Urt0RoYuR58BNJS6LO+xEFxo5m9b4k+1cXPIG7OV+OE=\""
+          "Value": "\"2JaAhvdQnfNMMnhWPauHOZ2k+dzftBmBjjownu3HC4g=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3228,7 +3183,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "qug0uehi2j"
+          "Value": "owsa6kxplw"
         },
         {
           "Name": "label",
@@ -3236,7 +3191,52 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-Urt0RoYuR58BNJS6LO+xEFxo5m9b4k+1cXPIG7OV+OE="
+          "Value": "sha256-2JaAhvdQnfNMMnhWPauHOZ2k+dzftBmBjjownu3HC4g="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/dist/js/bootstrap.poap4f3u6o.js",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "143686"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WdL2tWzdI6gzpVFnFzaxEwIj8WsZD5L1TlHTKQ2DO1g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "poap4f3u6o"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/dist/js/bootstrap.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WdL2tWzdI6gzpVFnFzaxEwIj8WsZD5L1TlHTKQ2DO1g="
         }
       ]
     },
@@ -3251,7 +3251,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1153"
+          "Value": "1131"
         },
         {
           "Name": "Content-Type",
@@ -3259,11 +3259,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"uunJtY5PqFdBggL7t4JIXPsTUExdWf4eu0i882swmJ4=\""
+          "Value": "\"myzi2Xk/FPD7GnfOZJYazBFX+yWFgVbEcTlJEQeXCss=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3273,12 +3273,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-uunJtY5PqFdBggL7t4JIXPsTUExdWf4eu0i882swmJ4="
+          "Value": "sha256-myzi2Xk/FPD7GnfOZJYazBFX+yWFgVbEcTlJEQeXCss="
         }
       ]
     },
     {
-      "Route": "lib/bootstrap/LICENSE.akijpr4vix",
+      "Route": "lib/bootstrap/LICENSE.5oo2ye9g4c",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\LICENSE",
       "Selectors": [],
       "ResponseHeaders": [
@@ -3288,7 +3288,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1153"
+          "Value": "1131"
         },
         {
           "Name": "Content-Type",
@@ -3296,11 +3296,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"uunJtY5PqFdBggL7t4JIXPsTUExdWf4eu0i882swmJ4=\""
+          "Value": "\"myzi2Xk/FPD7GnfOZJYazBFX+yWFgVbEcTlJEQeXCss=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3310,7 +3310,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "akijpr4vix"
+          "Value": "5oo2ye9g4c"
         },
         {
           "Name": "label",
@@ -3318,7 +3318,52 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-uunJtY5PqFdBggL7t4JIXPsTUExdWf4eu0i882swmJ4="
+          "Value": "sha256-myzi2Xk/FPD7GnfOZJYazBFX+yWFgVbEcTlJEQeXCss="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/README.i6jovj3f6q.md",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\README.md",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11991"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/markdown"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GhL36lZjielILbM5bTs07juwP0ubUFT2EaNYcc6wx50=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i6jovj3f6q"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/README.md"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GhL36lZjielILbM5bTs07juwP0ubUFT2EaNYcc6wx50="
         }
       ]
     },
@@ -3333,7 +3378,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12200"
+          "Value": "11991"
         },
         {
           "Name": "Content-Type",
@@ -3341,11 +3386,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"+psFtBmzNsyP6FAAMQ2TWsdbhLIPIHf/wk7bfSiBVfM=\""
+          "Value": "\"GhL36lZjielILbM5bTs07juwP0ubUFT2EaNYcc6wx50=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3355,97 +3400,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-+psFtBmzNsyP6FAAMQ2TWsdbhLIPIHf/wk7bfSiBVfM="
-        }
-      ]
-    },
-    {
-      "Route": "lib/bootstrap/README.uiiljo4i0a.md",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap\\README.md",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "12200"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/markdown"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"+psFtBmzNsyP6FAAMQ2TWsdbhLIPIHf/wk7bfSiBVfM=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "uiiljo4i0a"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap/README.md"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-+psFtBmzNsyP6FAAMQ2TWsdbhLIPIHf/wk7bfSiBVfM="
-        }
-      ]
-    },
-    {
-      "Route": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.7o14k7fc91.css",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\css\\bootstrap-glyphicons.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "15332"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"iR5IVM7pxN2xAnTMFuzb8s6bKp3cUQvM0CVaxL5A5R4=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "7o14k7fc91"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-iR5IVM7pxN2xAnTMFuzb8s6bKp3cUQvM0CVaxL5A5R4="
+          "Value": "sha256-GhL36lZjielILbM5bTs07juwP0ubUFT2EaNYcc6wx50="
         }
       ]
     },
@@ -3460,7 +3415,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "15332"
+          "Value": "14523"
         },
         {
           "Name": "Content-Type",
@@ -3468,11 +3423,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"iR5IVM7pxN2xAnTMFuzb8s6bKp3cUQvM0CVaxL5A5R4=\""
+          "Value": "\"3onMpdzXB/iApYOTIf786yeESEKT6rDCr0iiXqWMqH4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3482,7 +3437,97 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-iR5IVM7pxN2xAnTMFuzb8s6bKp3cUQvM0CVaxL5A5R4="
+          "Value": "sha256-3onMpdzXB/iApYOTIf786yeESEKT6rDCr0iiXqWMqH4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.ismbivwgyj.css",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\css\\bootstrap-glyphicons.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14523"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3onMpdzXB/iApYOTIf786yeESEKT6rDCr0iiXqWMqH4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ismbivwgyj"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3onMpdzXB/iApYOTIf786yeESEKT6rDCr0iiXqWMqH4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.min.569jtchv1l.css",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\css\\bootstrap-glyphicons.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11830"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"043sqaIiXIO8ehgr73Uk2TIu7wbd4AywV8n9nXQAak8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "569jtchv1l"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-043sqaIiXIO8ehgr73Uk2TIu7wbd4AywV8n9nXQAak8="
         }
       ]
     },
@@ -3497,7 +3542,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "11835"
+          "Value": "11830"
         },
         {
           "Name": "Content-Type",
@@ -3505,11 +3550,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"tEW3G33rYs3RI77RLeeXk9863omEEHwNvaBslaUL4pM=\""
+          "Value": "\"043sqaIiXIO8ehgr73Uk2TIu7wbd4AywV8n9nXQAak8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3519,52 +3564,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-tEW3G33rYs3RI77RLeeXk9863omEEHwNvaBslaUL4pM="
-        }
-      ]
-    },
-    {
-      "Route": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.min.k629ngt72g.css",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\css\\bootstrap-glyphicons.min.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "11835"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"tEW3G33rYs3RI77RLeeXk9863omEEHwNvaBslaUL4pM=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "k629ngt72g"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap4-glyphicons/css/bootstrap-glyphicons.min.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-tEW3G33rYs3RI77RLeeXk9863omEEHwNvaBslaUL4pM="
+          "Value": "sha256-043sqaIiXIO8ehgr73Uk2TIu7wbd4AywV8n9nXQAak8="
         }
       ]
     },
@@ -3591,7 +3591,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3628,7 +3628,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3647,6 +3647,51 @@
         {
           "Name": "integrity",
           "Value": "sha256-45UEQJN1fYKvyxOJV9BqHqk2G9zwtELQahioBRr1dFY="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap4-glyphicons/fonts/glyphicons/glyphicons-halflings-regular.masyeah4yd.svg",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\fonts\\glyphicons\\glyphicons-halflings-regular.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108738"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QvYGWdJlwaPDD5+kKry7Vr1KU69Ng9MW1t16NpA8Q+U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "masyeah4yd"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap4-glyphicons/fonts/glyphicons/glyphicons-halflings-regular.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QvYGWdJlwaPDD5+kKry7Vr1KU69Ng9MW1t16NpA8Q+U="
         }
       ]
     },
@@ -3673,7 +3718,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3696,51 +3741,6 @@
       ]
     },
     {
-      "Route": "lib/bootstrap4-glyphicons/fonts/glyphicons/glyphicons-halflings-regular.r3m9qmfdw3.svg",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\fonts\\glyphicons\\glyphicons-halflings-regular.svg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "109025"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/svg+xml"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"2YXNoDTqtMnyQDl2+NFx+/bvxLWTEH2LFAHlttqkYpU=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "r3m9qmfdw3"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap4-glyphicons/fonts/glyphicons/glyphicons-halflings-regular.svg"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-2YXNoDTqtMnyQDl2+NFx+/bvxLWTEH2LFAHlttqkYpU="
-        }
-      ]
-    },
-    {
       "Route": "lib/bootstrap4-glyphicons/fonts/glyphicons/glyphicons-halflings-regular.svg",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\fonts\\glyphicons\\glyphicons-halflings-regular.svg",
       "Selectors": [],
@@ -3751,7 +3751,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "109025"
+          "Value": "108738"
         },
         {
           "Name": "Content-Type",
@@ -3759,11 +3759,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"2YXNoDTqtMnyQDl2+NFx+/bvxLWTEH2LFAHlttqkYpU=\""
+          "Value": "\"QvYGWdJlwaPDD5+kKry7Vr1KU69Ng9MW1t16NpA8Q+U=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3773,7 +3773,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-2YXNoDTqtMnyQDl2+NFx+/bvxLWTEH2LFAHlttqkYpU="
+          "Value": "sha256-QvYGWdJlwaPDD5+kKry7Vr1KU69Ng9MW1t16NpA8Q+U="
         }
       ]
     },
@@ -3800,7 +3800,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3845,7 +3845,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3882,7 +3882,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3919,7 +3919,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3956,7 +3956,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3989,7 +3989,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "11558"
+          "Value": "11357"
         },
         {
           "Name": "Content-Type",
@@ -3997,11 +3997,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"HrhfyXIkWY2tGFK11kg7vPCqhgh5DcxleloqdhrpyMY=\""
+          "Value": "\"xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4011,12 +4011,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-HrhfyXIkWY2tGFK11kg7vPCqhgh5DcxleloqdhrpyMY="
+          "Value": "sha256-xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ="
         }
       ]
     },
     {
-      "Route": "lib/bootstrap4-glyphicons/LICENSE.iwxl1iw2pk",
+      "Route": "lib/bootstrap4-glyphicons/LICENSE.vi20d9u1w1",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\LICENSE",
       "Selectors": [],
       "ResponseHeaders": [
@@ -4026,7 +4026,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "11558"
+          "Value": "11357"
         },
         {
           "Name": "Content-Type",
@@ -4034,11 +4034,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"HrhfyXIkWY2tGFK11kg7vPCqhgh5DcxleloqdhrpyMY=\""
+          "Value": "\"xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4048,7 +4048,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "iwxl1iw2pk"
+          "Value": "vi20d9u1w1"
         },
         {
           "Name": "label",
@@ -4056,7 +4056,52 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-HrhfyXIkWY2tGFK11kg7vPCqhgh5DcxleloqdhrpyMY="
+          "Value": "sha256-xx0jnfkXJvxRnG63LTGOxlggYnIysveWIZ6H3PNdCrQ="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap4-glyphicons/maps/glyphicons-fontawesome.a6hx60li6p.less",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\maps\\glyphicons-fontawesome.less",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "53867"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zpT3oXI4QryzQUNjrUqtTw6SBfqgjYfceqzuDMeHbr4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "a6hx60li6p"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap4-glyphicons/maps/glyphicons-fontawesome.less"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zpT3oXI4QryzQUNjrUqtTw6SBfqgjYfceqzuDMeHbr4="
         }
       ]
     },
@@ -4071,7 +4116,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "54008"
+          "Value": "51062"
         },
         {
           "Name": "Content-Type",
@@ -4079,11 +4124,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"xEfBRluyN1cZRjElJiobjwewnD8G5pmIUs5bVs7cV8I=\""
+          "Value": "\"F8JM1/8+I7u7Ss6PfOPp0vLgVjUqt0SbpE+y0qRdA00=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4093,12 +4138,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-xEfBRluyN1cZRjElJiobjwewnD8G5pmIUs5bVs7cV8I="
+          "Value": "sha256-F8JM1/8+I7u7Ss6PfOPp0vLgVjUqt0SbpE+y0qRdA00="
         }
       ]
     },
     {
-      "Route": "lib/bootstrap4-glyphicons/maps/glyphicons-fontawesome.cyfkun2o9o.css",
+      "Route": "lib/bootstrap4-glyphicons/maps/glyphicons-fontawesome.l5aubhu0bo.css",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\maps\\glyphicons-fontawesome.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -4108,7 +4153,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "54008"
+          "Value": "51062"
         },
         {
           "Name": "Content-Type",
@@ -4116,11 +4161,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"xEfBRluyN1cZRjElJiobjwewnD8G5pmIUs5bVs7cV8I=\""
+          "Value": "\"F8JM1/8+I7u7Ss6PfOPp0vLgVjUqt0SbpE+y0qRdA00=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4130,7 +4175,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "cyfkun2o9o"
+          "Value": "l5aubhu0bo"
         },
         {
           "Name": "label",
@@ -4138,7 +4183,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-xEfBRluyN1cZRjElJiobjwewnD8G5pmIUs5bVs7cV8I="
+          "Value": "sha256-F8JM1/8+I7u7Ss6PfOPp0vLgVjUqt0SbpE+y0qRdA00="
         }
       ]
     },
@@ -4153,7 +4198,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "57757"
+          "Value": "53867"
         },
         {
           "Name": "Content-Type",
@@ -4161,11 +4206,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"mbRCuSk2/Jsc3sYSND3A9lF29Zd6lZmUkGUf+k3CDYE=\""
+          "Value": "\"zpT3oXI4QryzQUNjrUqtTw6SBfqgjYfceqzuDMeHbr4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4175,7 +4220,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-mbRCuSk2/Jsc3sYSND3A9lF29Zd6lZmUkGUf+k3CDYE="
+          "Value": "sha256-zpT3oXI4QryzQUNjrUqtTw6SBfqgjYfceqzuDMeHbr4="
         }
       ]
     },
@@ -4202,7 +4247,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4239,7 +4284,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4262,51 +4307,6 @@
       ]
     },
     {
-      "Route": "lib/bootstrap4-glyphicons/maps/glyphicons-fontawesome.pw8q1p6cj5.less",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\bootstrap4-glyphicons\\maps\\glyphicons-fontawesome.less",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "57757"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/octet-stream"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"mbRCuSk2/Jsc3sYSND3A9lF29Zd6lZmUkGUf+k3CDYE=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "pw8q1p6cj5"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/bootstrap4-glyphicons/maps/glyphicons-fontawesome.less"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-mbRCuSk2/Jsc3sYSND3A9lF29Zd6lZmUkGUf+k3CDYE="
-        }
-      ]
-    },
-    {
       "Route": "lib/jquery/dist/jquery.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "Selectors": [],
@@ -4317,7 +4317,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "298502"
+          "Value": "287630"
         },
         {
           "Name": "Content-Type",
@@ -4325,11 +4325,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"oo12yYOwbYfrLG1t6v9+HU+vMvEnlKkr1eIcdUwG7Zs=\""
+          "Value": "\"QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4339,7 +4339,52 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-oo12yYOwbYfrLG1t6v9+HU+vMvEnlKkr1eIcdUwG7Zs="
+          "Value": "sha256-QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.min.5trh6b1mit.js",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "89476"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5trh6b1mit"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery/dist/jquery.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
         }
       ]
     },
@@ -4366,7 +4411,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4399,7 +4444,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "89478"
+          "Value": "89476"
         },
         {
           "Name": "Content-Type",
@@ -4407,11 +4452,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"82hEkGrSMJh3quMSG4f7FbngmAPLTDM63H4eNayS4Us=\""
+          "Value": "\"9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4421,7 +4466,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-82hEkGrSMJh3quMSG4f7FbngmAPLTDM63H4eNayS4Us="
+          "Value": "sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
         }
       ]
     },
@@ -4448,7 +4493,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4463,96 +4508,6 @@
       ]
     },
     {
-      "Route": "lib/jquery/dist/jquery.min.rm8d4uw1xt.js",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "89478"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"82hEkGrSMJh3quMSG4f7FbngmAPLTDM63H4eNayS4Us=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "rm8d4uw1xt"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/jquery/dist/jquery.min.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-82hEkGrSMJh3quMSG4f7FbngmAPLTDM63H4eNayS4Us="
-        }
-      ]
-    },
-    {
-      "Route": "lib/jquery/dist/jquery.slim.d69wl3ri9r.js",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "243235"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"dUctYlJC5mEdVpwfQdsaC/DusCTF3JRxSkRvqBf9YEM=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "d69wl3ri9r"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/jquery/dist/jquery.slim.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-dUctYlJC5mEdVpwfQdsaC/DusCTF3JRxSkRvqBf9YEM="
-        }
-      ]
-    },
-    {
       "Route": "lib/jquery/dist/jquery.slim.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
       "Selectors": [],
@@ -4563,7 +4518,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "243235"
+          "Value": "234458"
         },
         {
           "Name": "Content-Type",
@@ -4571,11 +4526,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dUctYlJC5mEdVpwfQdsaC/DusCTF3JRxSkRvqBf9YEM=\""
+          "Value": "\"DrT5NfxfbHvMHux31Lkhxg42LY6of8TaYyK50jnxRnM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:03 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4585,7 +4540,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-dUctYlJC5mEdVpwfQdsaC/DusCTF3JRxSkRvqBf9YEM="
+          "Value": "sha256-DrT5NfxfbHvMHux31Lkhxg42LY6of8TaYyK50jnxRnM="
         }
       ]
     },
@@ -4612,7 +4567,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:03 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4645,7 +4600,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "72382"
+          "Value": "72380"
         },
         {
           "Name": "Content-Type",
@@ -4653,11 +4608,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"GKc/Ggw4TYpRFISB2sJfIOjWaFWhLlk1nbwJijGoY7o=\""
+          "Value": "\"4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:03 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4667,7 +4622,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-GKc/Ggw4TYpRFISB2sJfIOjWaFWhLlk1nbwJijGoY7o="
+          "Value": "sha256-4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs="
         }
       ]
     },
@@ -4694,7 +4649,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:03 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4709,7 +4664,7 @@
       ]
     },
     {
-      "Route": "lib/jquery/dist/jquery.slim.min.w2zaj1k8fa.js",
+      "Route": "lib/jquery/dist/jquery.slim.min.t0knxd0p3j.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -4719,7 +4674,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "72382"
+          "Value": "72380"
         },
         {
           "Name": "Content-Type",
@@ -4727,11 +4682,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"GKc/Ggw4TYpRFISB2sJfIOjWaFWhLlk1nbwJijGoY7o=\""
+          "Value": "\"4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:03 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4741,7 +4696,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "w2zaj1k8fa"
+          "Value": "t0knxd0p3j"
         },
         {
           "Name": "label",
@@ -4749,12 +4704,57 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-GKc/Ggw4TYpRFISB2sJfIOjWaFWhLlk1nbwJijGoY7o="
+          "Value": "sha256-4+XzXVhsDmqanXGHaHvgh1gMQKX40OUvDEBTu8JcmNs="
         }
       ]
     },
     {
-      "Route": "lib/jquery/dist/jquery.ukz1g2vv03.js",
+      "Route": "lib/jquery/dist/jquery.slim.yks9jwqdnr.js",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "234458"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DrT5NfxfbHvMHux31Lkhxg42LY6of8TaYyK50jnxRnM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yks9jwqdnr"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery/dist/jquery.slim.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DrT5NfxfbHvMHux31Lkhxg42LY6of8TaYyK50jnxRnM="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/dist/jquery.vwa26bmbsk.js",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -4764,7 +4764,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "298502"
+          "Value": "287630"
         },
         {
           "Name": "Content-Type",
@@ -4772,11 +4772,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"oo12yYOwbYfrLG1t6v9+HU+vMvEnlKkr1eIcdUwG7Zs=\""
+          "Value": "\"QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4786,7 +4786,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ukz1g2vv03"
+          "Value": "vwa26bmbsk"
         },
         {
           "Name": "label",
@@ -4794,12 +4794,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-oo12yYOwbYfrLG1t6v9+HU+vMvEnlKkr1eIcdUwG7Zs="
+          "Value": "sha256-QWo7LDvxbWT2tbbQ97B53yJnYU3WhH/C8ycbRAkjPDc="
         }
       ]
     },
     {
-      "Route": "lib/jquery/LICENSE.oqajbudhie.txt",
+      "Route": "lib/jquery/LICENSE.33bcjk7gyg.txt",
       "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "Selectors": [],
       "ResponseHeaders": [
@@ -4809,7 +4809,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1115"
+          "Value": "1095"
         },
         {
           "Name": "Content-Type",
@@ -4817,11 +4817,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"IPDmmnDKeuZ2ag+lFwpz/Pb3kcWZkWttqV1ur2AxPps=\""
+          "Value": "\"H/YDEY79sxN5lWfLSkCFlJVDhPQIQ8pvKcWW9bH4kH0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4831,7 +4831,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "oqajbudhie"
+          "Value": "33bcjk7gyg"
         },
         {
           "Name": "label",
@@ -4839,7 +4839,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-IPDmmnDKeuZ2ag+lFwpz/Pb3kcWZkWttqV1ur2AxPps="
+          "Value": "sha256-H/YDEY79sxN5lWfLSkCFlJVDhPQIQ8pvKcWW9bH4kH0="
         }
       ]
     },
@@ -4854,7 +4854,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1115"
+          "Value": "1095"
         },
         {
           "Name": "Content-Type",
@@ -4862,11 +4862,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"IPDmmnDKeuZ2ag+lFwpz/Pb3kcWZkWttqV1ur2AxPps=\""
+          "Value": "\"H/YDEY79sxN5lWfLSkCFlJVDhPQIQ8pvKcWW9bH4kH0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4876,7 +4876,52 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-IPDmmnDKeuZ2ag+lFwpz/Pb3kcWZkWttqV1ur2AxPps="
+          "Value": "sha256-H/YDEY79sxN5lWfLSkCFlJVDhPQIQ8pvKcWW9bH4kH0="
+        }
+      ]
+    },
+    {
+      "Route": "lib/jquery/README.gvt36kw2jb.md",
+      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\README.md",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/markdown"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BDCRyYegEcPxQYM28W8IwtCFbNSdDctV+849FZVNF4o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gvt36kw2jb"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/jquery/README.md"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-BDCRyYegEcPxQYM28W8IwtCFbNSdDctV+849FZVNF4o="
         }
       ]
     },
@@ -4891,7 +4936,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2078"
+          "Value": "2016"
         },
         {
           "Name": "Content-Type",
@@ -4899,11 +4944,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"JrH/0shezfLLp5cmgmjSisdvGCoLTh3P9VCuQY9CiNQ=\""
+          "Value": "\"BDCRyYegEcPxQYM28W8IwtCFbNSdDctV+849FZVNF4o=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
+          "Value": "Tue, 12 Nov 2024 13:39:02 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4913,52 +4958,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-JrH/0shezfLLp5cmgmjSisdvGCoLTh3P9VCuQY9CiNQ="
-        }
-      ]
-    },
-    {
-      "Route": "lib/jquery/README.uz1jiftsed.md",
-      "AssetFile": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\wwwroot\\lib\\jquery\\README.md",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2078"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/markdown"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"JrH/0shezfLLp5cmgmjSisdvGCoLTh3P9VCuQY9CiNQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 00:00:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "uz1jiftsed"
-        },
-        {
-          "Name": "label",
-          "Value": "lib/jquery/README.md"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-JrH/0shezfLLp5cmgmjSisdvGCoLTh3P9VCuQY9CiNQ="
+          "Value": "sha256-BDCRyYegEcPxQYM28W8IwtCFbNSdDctV+849FZVNF4o="
         }
       ]
     }

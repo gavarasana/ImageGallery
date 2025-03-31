@@ -1,4 +1,4 @@
-﻿    using Duende.IdentityServer;
+﻿using Duende.IdentityServer;
 using Duende.IdentityServer.Models;
 using IdentityModel;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
@@ -20,6 +20,7 @@ public static class Config
         new ApiScope[]
             { new ApiScope("imagegallery.fullaccess","Full access"),
                 new ApiScope("imagegallery.readAccess","Read access"),
+                new ApiScope("musicapi.fullaccess","Full access to Music Catalog")
             };
 
     public static IEnumerable<ApiResource> ApiResources =>
@@ -29,6 +30,10 @@ public static class Config
                Scopes = { "imagegallery.fullaccess", "imagegallery.readaccess" }
 
             },
+                new ApiResource("musiccatalogapi","Full access to Music Catalog")
+                {
+                    Scopes = { "musicapi.fullaccess"}
+                },
                 new ApiResource ("customerApi", "Customer API")
                 {
                     Scopes = { "customerApi.readAccess", "imagegallery.fullaccess" }
@@ -90,7 +95,7 @@ public static class Config
                         IdentityServerConstants.StandardScopes.Profile,
                         IdentityServerConstants.StandardScopes.Email,
                         "roles",
-                        "musicgallery.fullaccess"
+                        "musicapi.fullaccess"
                     }
                 },
             };

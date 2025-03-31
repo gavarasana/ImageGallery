@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ImageGallery.Model")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+031311a957124e6fd76da78d8b6b7b2d82c7a359")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+868f931a1ba1de6f828d426d24720c7352f22f92")]
 [assembly: System.Reflection.AssemblyProductAttribute("ImageGallery.Model")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ImageGallery.Model")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

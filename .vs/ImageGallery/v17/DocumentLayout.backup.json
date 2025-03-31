@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\code\\learn\\idp\\ImageGallery\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1749394D-2017-4D16-ADD7-B49AEFD44F7A}|ImageGallery.API\\ImageGallery.API.csproj|c:\\code\\learn\\idp\\imagegallery\\imagegallery.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1749394D-2017-4D16-ADD7-B49AEFD44F7A}|ImageGallery.API\\ImageGallery.API.csproj|solutionrelative:imagegallery.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1749394D-2017-4D16-ADD7-B49AEFD44F7A}|ImageGallery.API\\ImageGallery.API.csproj|c:\\code\\learn\\idp\\imagegallery\\imagegallery.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1749394D-2017-4D16-ADD7-B49AEFD44F7A}|ImageGallery.API\\ImageGallery.API.csproj|solutionrelative:imagegallery.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6099AF9E-B3E3-4676-A858-D59935D5330F}|ImageGallery.Client\\ImageGallery.Client.csproj|c:\\code\\learn\\idp\\imagegallery\\imagegallery.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6099AF9E-B3E3-4676-A858-D59935D5330F}|ImageGallery.Client\\ImageGallery.Client.csproj|solutionrelative:imagegallery.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -27,6 +35,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "ImageGallery.API\\Controllers\\ImagesController.cs",
+              "ToolTip": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "ImageGallery.API\\Controllers\\ImagesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T18:56:20.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\Program.cs",
+              "RelativeDocumentMoniker": "ImageGallery.API\\Program.cs",
+              "ToolTip": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.API\\Program.cs",
+              "RelativeToolTip": "ImageGallery.API\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T18:46:29.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Client\\appsettings.json",
               "RelativeDocumentMoniker": "ImageGallery.Client\\appsettings.json",
@@ -34,21 +68,19 @@
               "RelativeToolTip": "ImageGallery.Client\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-03-15T23:47:37.916Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-15T23:47:37.916Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Client\\Program.cs",
               "RelativeDocumentMoniker": "ImageGallery.Client\\Program.cs",
               "ToolTip": "C:\\code\\learn\\idp\\ImageGallery\\ImageGallery.Client\\Program.cs",
               "RelativeToolTip": "ImageGallery.Client\\Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACYAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-15T23:44:41.307Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-15T23:44:41.307Z"
             }
           ]
         }
