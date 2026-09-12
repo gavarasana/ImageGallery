@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|c:\\code\\learn\\idp\\imagegallery\\hobron.identityserver\\pages\\testusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|solutionrelative:pages\\testusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|c:\\code\\learn\\idp\\imagegallery\\hobron.identityserver\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|solutionrelative:config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|c:\\code\\learn\\idp\\imagegallery\\hobron.identityserver\\hostingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|solutionrelative:hostingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|c:\\code\\learn\\idp\\imagegallery\\hobron.identityserver\\pages\\testusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|solutionrelative:pages\\testusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{116AC686-C431-4562-9379-2CD81CFED09B}|Hobron.IdentityServer.csproj|c:\\code\\learn\\idp\\imagegallery\\hobron.identityserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -26,15 +26,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Config.cs",
+              "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Config.cs",
+              "RelativeDocumentMoniker": "Config.cs",
+              "ToolTip": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Config.cs",
+              "RelativeToolTip": "Config.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAApwCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T00:08:08.749Z",
+              "IsPinned": true
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "HostingExtensions.cs",
               "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\HostingExtensions.cs",
               "RelativeDocumentMoniker": "HostingExtensions.cs",
@@ -46,15 +59,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "TestUsers.cs",
               "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Pages\\TestUsers.cs",
               "RelativeDocumentMoniker": "Pages\\TestUsers.cs",
               "ToolTip": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Pages\\TestUsers.cs",
               "RelativeToolTip": "Pages\\TestUsers.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAgwDAAAABMAAAAAAAAAA==",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDAAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-16T00:11:10.078Z"
+              "WhenOpened": "2025-03-16T00:11:10.078Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -67,19 +81,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-03-16T00:10:30.728Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Config.cs",
-              "DocumentMoniker": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Config.cs",
-              "RelativeDocumentMoniker": "Config.cs",
-              "ToolTip": "C:\\code\\learn\\idp\\ImageGallery\\Hobron.IdentityServer\\Config.cs",
-              "RelativeToolTip": "Config.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAApwD8AAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-16T00:08:08.749Z",
-              "EditorCaption": ""
             }
           ]
         }

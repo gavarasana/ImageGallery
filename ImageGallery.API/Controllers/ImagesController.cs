@@ -8,7 +8,7 @@ namespace ImageGallery.API.Controllers
 {
     [Route("api/images")]
     [ApiController]
-    [Authorize]
+  //  [Authorize]
     public class ImagesController : ControllerBase
     {
         private readonly IGalleryRepository _galleryRepository;

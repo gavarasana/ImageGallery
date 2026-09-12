@@ -17,6 +17,7 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             options.TokenValidationParameters.RoleClaimType = "role";
             options.TokenValidationParameters.NameClaimType = "given_name";
             options.TokenValidationParameters.ValidTypes = new[] { "at+jwt" };
+            
             options.Audience = "imagegalleryapi";
         });
 
@@ -33,7 +34,10 @@ builder.Services.AddDbContext<GalleryContext>(options =>
 builder.Services.AddScoped<IGalleryRepository, GalleryRepository>();
 
 // register AutoMapper-related services
-builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
+builder.Services.AddAutoMapper(cfg => 
+{
+    cfg.AddMaps(AppDomain.CurrentDomain.GetAssemblies());
+});
 
 var app = builder.Build();
 
