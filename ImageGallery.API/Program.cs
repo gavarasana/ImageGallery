@@ -26,8 +26,7 @@ builder.Services.AddControllers()
 
 builder.Services.AddDbContext<GalleryContext>(options =>
 {
-    options.UseSqlite(
-        builder.Configuration["ConnectionStrings:ImageGalleryDBConnectionString"]);
+    options.UseSqlServer(builder.Configuration.GetConnectionString("ImageGalleryDBConnectionString"));
 });
 
 // register the repository

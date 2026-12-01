@@ -18,7 +18,7 @@ public static class Config
 
     public static IEnumerable<ApiScope> ApiScopes =>
         new ApiScope[]
-            { new ApiScope("imagegallery.fullaccess","Full access"),
+            { new ApiScope("imagegallery.fullaccess","Image Gallery Full access"),
                 new ApiScope("imagegallery.readAccess","Read access"),
                 new ApiScope("musicapi.fullaccess","Full access to Music Catalog")
             };

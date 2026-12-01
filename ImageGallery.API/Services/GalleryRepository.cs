@@ -26,6 +26,10 @@ namespace ImageGallery.API.Services
   
         public async Task<IEnumerable<Image>> GetImagesAsync(string ownerId)
         {
+            if (string.IsNullOrEmpty(ownerId))
+            {
+                return await _context.Images.OrderBy(i => i.Title).ToListAsync();
+            }
             return await _context.Images.Where(i => i.OwnerId == ownerId)
                 .OrderBy(i => i.Title).ToListAsync();
         }

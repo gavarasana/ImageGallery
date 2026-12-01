@@ -1,15 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31919.166
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12402.416
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ImageGallery.Client", "ImageGallery.Client\ImageGallery.Client.csproj", "{6099AF9E-B3E3-4676-A858-D59935D5330F}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ImageGallery.API", "ImageGallery.API\ImageGallery.API.csproj", "{1749394D-2017-4D16-ADD7-B49AEFD44F7A}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ImageGallery.Model", "ImageGallery.Model\ImageGallery.Model.csproj", "{6801DFE6-631B-427F-8DA4-DEB196D93AB3}"
-EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Hobron.IdentityServer", "Hobron.IdentityServer\Hobron.IdentityServer.csproj", "{EF8FB891-6A82-421F-B49D-BCB14AA4F5C8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageGallery.Authorizations", "ImageAuthroization\ImageGallery.Authorizations.csproj", "{9072825D-AE25-42E8-89BE-67961FB20BFB}"
 EndProject
@@ -31,10 +29,6 @@ Global
 		{6801DFE6-631B-427F-8DA4-DEB196D93AB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6801DFE6-631B-427F-8DA4-DEB196D93AB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6801DFE6-631B-427F-8DA4-DEB196D93AB3}.Release|Any CPU.Build.0 = Release|Any CPU
-		{EF8FB891-6A82-421F-B49D-BCB14AA4F5C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{EF8FB891-6A82-421F-B49D-BCB14AA4F5C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{EF8FB891-6A82-421F-B49D-BCB14AA4F5C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{EF8FB891-6A82-421F-B49D-BCB14AA4F5C8}.Release|Any CPU.Build.0 = Release|Any CPU
 		{9072825D-AE25-42E8-89BE-67961FB20BFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{9072825D-AE25-42E8-89BE-67961FB20BFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9072825D-AE25-42E8-89BE-67961FB20BFB}.Release|Any CPU.ActiveCfg = Release|Any CPU

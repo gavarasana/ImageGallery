@@ -26,9 +26,10 @@ namespace ImageGallery.Client.Controllers
         public async Task<IActionResult> Index()
         {
             await LogTokenInformation();
+            var accessToken = await HttpContext.GetTokenAsync("access_token");
 
             var httpClient = _httpClientFactory.CreateClient("APIClient");
-            httpClient.DefaultRequestHeaders.Add("Authorization", $"Bearer {await HttpContext.GetTokenAsync("access_token")}");
+            httpClient.DefaultRequestHeaders.Add("Authorization", $"Bearer {accessToken}");
 
             var request = new HttpRequestMessage(
                 HttpMethod.Get,
@@ -37,7 +38,7 @@ namespace ImageGallery.Client.Controllers
             var response = await httpClient.SendAsync(
                 request, HttpCompletionOption.ResponseHeadersRead).ConfigureAwait(false);
 
-            response.EnsureSuccessStatusCode();
+             response.EnsureSuccessStatusCode();
 
             using (var responseStream = await response.Content.ReadAsStreamAsync())
             {
