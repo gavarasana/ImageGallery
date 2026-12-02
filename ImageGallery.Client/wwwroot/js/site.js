@@ -1,4 +1,8 @@
-﻿// Please see documentation at https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification
-// for details on configuring this project to bundle and minify static web assets.
-
-// Write your JavaScript code.
+﻿const homeCarousel = document.getElementById("homeCarousel");
+if (homeCarousel && homeCarousel.querySelectorAll(".carousel-item").length > 1) {
+    const carousel = new bootstrap.Carousel(homeCarousel, { interval: 5000 });
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const updateCarouselMotion = () => reducedMotion.matches ? carousel.pause() : carousel.cycle();
+    reducedMotion.addEventListener("change", updateCarouselMotion);
+    updateCarouselMotion();
+}

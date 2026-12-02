@@ -1,0 +1,57 @@
+@model string[]
+
+<section class="home-hero">
+    <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+            <p class="home-eyebrow">Your memories, in one place</p>
+            <h1>Give your favorite moments a home.</h1>
+            <p class="home-intro">
+                Image Gallery is a place to collect your favorite pictures and give each one a title,
+                so the moments that matter are easy to revisit.
+            </p>
+            <p>
+                We're building more ways to tell the story behind each picture, including richer
+                descriptions and the choice to share pictures publicly. This app is a work in progress,
+                with more features to come.
+            </p>
+            <a class="btn btn-primary btn-lg home-action" asp-controller="Gallery" asp-action="Index">
+                @(User.Identity?.IsAuthenticated == true ? "Go to your gallery" : "Login")
+            </a>
+        </div>
+        <div class="col-lg-7">
+            @if (Model.Length > 0)
+            {
+                <div id="homeCarousel" class="carousel slide home-carousel" data-bs-interval="5000"
+                     role="region" aria-roledescription="carousel" aria-label="Featured photographs">
+                    <div class="carousel-inner">
+                        @for (var index = 0; index < Model.Length; index++)
+                        {
+                            var imageName = Model[index];
+                            var imageUrl = Url.Content("~/images/" + Uri.EscapeDataString(imageName));
+                            var imageLabel = System.IO.Path.GetFileNameWithoutExtension(imageName).Replace("-", " ").Replace("_", " ");
+                            <div class="carousel-item @(index == 0 ? "active" : "")">
+                                <img src="@imageUrl" class="d-block w-100 home-carousel-image"
+                                     alt="Photograph: @imageLabel" loading="@(index == 0 ? "eager" : "lazy")" />
+                            </div>
+                        }
+                    </div>
+                    @if (Model.Length > 1)
+                    {
+                        <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous photograph</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next photograph</span>
+                        </button>
+                    }
+                </div>
+            }
+            else
+            {
+                <div class="home-carousel-empty">Featured photographs are coming soon.</div>
+            }
+        </div>
+    </div>
+</section>
