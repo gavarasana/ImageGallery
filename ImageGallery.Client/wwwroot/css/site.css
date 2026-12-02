@@ -69,3 +69,66 @@ textarea {
     width: 100%;
     height: auto;
 }
+
+.home-hero {
+    padding: 4rem 0 5rem;
+}
+
+.home-hero h1 {
+    color: #17283e;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.08;
+    margin-bottom: 1.5rem;
+}
+
+.home-hero p {
+    color: #536477;
+    line-height: 1.7;
+}
+
+.home-hero .home-eyebrow {
+    color: #315d8b;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.home-intro {
+    font-size: 1.15rem;
+}
+
+.home-action {
+    margin-top: 1rem;
+}
+
+.home-carousel,
+.home-carousel-empty {
+    border-radius: 1rem;
+    box-shadow: 0 1rem 2.5rem rgba(23, 40, 62, 0.16);
+    overflow: hidden;
+}
+
+.home-carousel-image {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.home-carousel-empty {
+    align-items: center;
+    aspect-ratio: 4 / 3;
+    background: #edf2f7;
+    color: #536477;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+@media (max-width: 991.98px) {
+    .home-hero {
+        padding: 2rem 0 3rem;
+    }
+}
