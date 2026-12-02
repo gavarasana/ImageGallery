@@ -17,7 +17,7 @@ namespace ImageGallery.Client.ViewModels
 
         public AddImageViewModel()
         {
-
+            Title = string.Empty;
         }
     }
 }
